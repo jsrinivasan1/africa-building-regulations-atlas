@@ -1,0 +1,2039 @@
+{
+  "country": "Rwanda",
+  "iso3": "RWA",
+  "generated": "2025-12-14",
+  "source_file": "20251212 Business Ready Indicators Vs Sub Saharian Building Regulations Report.xlsx",
+  "themes": [
+    {
+      "name": "Building Control aspects",
+      "topics": [
+        {
+          "name": "CERTIFICATION OF PROFESSIONALS",
+          "indicators": [
+            {
+              "indicator": "The country has professional certification and registration mechanisms",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            }
+          ]
+        },
+        {
+          "name": "GENERAL",
+          "indicators": [
+            {
+              "indicator": "Clearly defined building control regulations",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Type of jurisdiction for administration of building control regulations",
+              "value": "Hybrid Approach",
+              "source": "Global Assessment of Building Code"
+            }
+          ]
+        },
+        {
+          "name": "INSPECTIONS",
+          "indicators": [
+            {
+              "indicator": "Are Phased inspections required by law to be carried out during construction?",
+              "value": "Yes",
+              "source": "B-ready Methodology (1.2.1.6. - 3)"
+            },
+            {
+              "indicator": "Are random/unscheduled inspections required by law to be carried out during construction?",
+              "value": "Yes",
+              "source": "B-ready Methodology (1.2.1.6. - 2)"
+            },
+            {
+              "indicator": "Are Risk-based type inspections required by law to be carried out during construction?",
+              "value": "No Data",
+              "source": "B-ready Methodology (1.2.1.6. - 4)"
+            },
+            {
+              "indicator": "Are technical inspections for structural safety (if any) required by law to be carried out during construction?",
+              "value": "No",
+              "source": "B-ready Methodology (1.2.1.6. - 1)"
+            },
+            {
+              "indicator": "The building control framework integrates inspections by the authority in charge during the construction process",
+              "value": "Partial",
+              "source": "Global Assessment of Building Code"
+            }
+          ]
+        },
+        {
+          "name": "RESPONSABILITY FOR COMPLIANCE",
+          "indicators": [
+            {
+              "indicator": "According to the law, is a private and external firms of certified architects and/or civil engineers (third party professionals to be hired by the builder) responsible for verifying compliance of building plans with existing building regulations?",
+              "value": "Yes",
+              "source": "B-ready Methodology (1.2.1.5. - 2)"
+            },
+            {
+              "indicator": "According to the law, is a Public agency (somebody other than an architect or engineer) responsible for verifying compliance of building plans with existing building regulations?",
+              "value": "No",
+              "source": "B-ready Methodology (1.2.1.5. - 4)"
+            },
+            {
+              "indicator": "According to the law, is the construction company held liable for structural defects or problems once the building is in use?",
+              "value": "Yes",
+              "source": "B-ready Methodology (1.2.1.9.)"
+            },
+            {
+              "indicator": "According to the law, is the professional or agency conducting technical inspections during construction held liable for structural defects or problems once the building is in use?",
+              "value": "Yes",
+              "source": "B-ready Methodology (1.2.1.9.)"
+            },
+            {
+              "indicator": "According to the law, is the public agency (i.e., technical department of the municipality) responsible for verifying compliance of building plans with existing building regulations?",
+              "value": "Yes",
+              "source": "B-ready Methodology (1.2.1.5. - 1)"
+            },
+            {
+              "indicator": "According to the law, the architect/engineer who prepared the plans shall submit an attestation to the permit-issuing agency ?",
+              "value": "Yes",
+              "source": "B-ready Methodology (1.2.1.5. - 3)"
+            },
+            {
+              "indicator": "If there are structural problems in a building once it is in use, are the responsible architects or engineers legally held liable according to the law?",
+              "value": "Yes",
+              "source": "B-ready Methodology (1.2.1.9.)"
+            },
+            {
+              "indicator": "Is liability for structural defects in the measured city defined by law once a building is in use or occupied?",
+              "value": "1",
+              "source": "B-ready Methodology (1.2.1.9.)"
+            }
+          ]
+        },
+        {
+          "name": "TECHNICAL SUPERVISION",
+          "indicators": [
+            {
+              "indicator": "Being a registered member of the order (association) of architects or civil engineers  is legally required to conduct technical supervisions/inspections of construction projects?",
+              "value": "Yes",
+              "source": "B-ready Methodology (1.2.1.10. - 3)"
+            },
+            {
+              "indicator": "Being an accredited architect or engineer is legally required to conduct technical supervisions/inspections of construction projects?",
+              "value": "Yes",
+              "source": "B-ready Methodology (1.2.1.10. - 1)"
+            },
+            {
+              "indicator": "Having a minimum number of years of practical experience is legally required to conduct technical supervisions/inspections of construction projects?",
+              "value": "No Data",
+              "source": "B-ready Methodology (1.2.1.10. - 2)"
+            },
+            {
+              "indicator": "Having to pass a qualification examis legally required to conduct technical supervisions/inspections of construction projects?",
+              "value": "Yes",
+              "source": "B-ready Methodology (1.2.1.10. - 4)"
+            }
+          ]
+        },
+        {
+          "name": "ZONING AND PLANNING REGULATIONS",
+          "indicators": [
+            {
+              "indicator": "Are there clear defined steps to modifying the zoning/land use plan in the measured city?",
+              "value": "Yes",
+              "source": "B-ready Methodology (2.3.2.7.)"
+            },
+            {
+              "indicator": "How is adherence to zoning regulations verified before submitting building permit applications in the measured city ?",
+              "value": "1",
+              "source": "B-ready Methodology (2.3.2.8.)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Building design standards",
+      "topics": [
+        {
+          "name": "ACCESSIBILITY",
+          "indicators": [
+            {
+              "indicator": "Building facilities (sanitary or other)",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Building fixtures and fittings",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Countries with a building code integrating requirements Accessibility and usability of internal facilities",
+              "value": "Yes",
+              "source": "Sub-Saharian Building regulations Report"
+            },
+            {
+              "indicator": "Countries with a building code integrating requirements Fixture and signals",
+              "value": "Yes",
+              "source": "Sub-Saharian Building regulations Report"
+            },
+            {
+              "indicator": "Countries with a building code integrating requirements for Access route and means",
+              "value": "Yes",
+              "source": "Sub-Saharian Building regulations Report"
+            },
+            {
+              "indicator": "Entrances, doors, and lobbies",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Evacuation and safe egress",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "External environment",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Horizontal and vertical circulatio",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            }
+          ]
+        },
+        {
+          "name": "BUILDING CLASSIFICATION",
+          "indicators": [
+            {
+              "indicator": "Countries with a building code integrating building classification according to certain criteria (e.g., usage; size)",
+              "value": "Yes",
+              "source": "B-ready Methodology (1.2.1.2. - 2)"
+            },
+            {
+              "indicator": "Countries with a building code integrating Height and areas limitations based on the type of construction",
+              "value": "Yes",
+              "source": "Sub-Saharian Building regulations Report"
+            },
+            {
+              "indicator": "Countries with a building code integrating Special considerations for specific building types",
+              "value": "No",
+              "source": "Sub-Saharian Building regulations Report"
+            },
+            {
+              "indicator": "Countries with a building code integrating Use and occupancy classifications",
+              "value": "Yes",
+              "source": "Sub-Saharian Building regulations Report"
+            },
+            {
+              "indicator": "The building control process integrates a tiered system of building categories to determine application requirements and allocate human resources",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            }
+          ]
+        },
+        {
+          "name": "CONSTRUCTION MATERIALS",
+          "indicators": [
+            {
+              "indicator": "Asbestos are regulated",
+              "value": "Yes",
+              "source": "B-ready Methodology (1.2.1.4. - 1)"
+            },
+            {
+              "indicator": "Asbestos are required to be inspected/tested by law",
+              "value": "Yes",
+              "source": "B-ready Methodology (1.2.1.8. - 1)"
+            },
+            {
+              "indicator": "Does the regulatory framework require permits for the handling, removal, and disposal of regulated construction materials that pose health risks?",
+              "value": "Yes",
+              "source": "B-ready Methodology (1.2.1.3.)"
+            },
+            {
+              "indicator": "Lead-containing pipes, components, paints are required to be inspected/tested by law",
+              "value": "No",
+              "source": "B-ready Methodology (1.2.1.8. - 2)"
+            },
+            {
+              "indicator": "Lead-containing pipes, components, paints are required to be inspected/tested by law are regulated",
+              "value": "No",
+              "source": "B-ready Methodology (1.2.1.4. - 2)"
+            },
+            {
+              "indicator": "Mercury-containing fluorescent lamps, thermostats, and electric devices are regulated",
+              "value": "No",
+              "source": "B-ready Methodology (1.2.1.4. - 3)"
+            },
+            {
+              "indicator": "Mercury-containing fluorescent lamps, thermostats, and electric devices are required to be inspected/tested by law",
+              "value": "No",
+              "source": "B-ready Methodology (1.2.1.8. - 3)"
+            },
+            {
+              "indicator": "Polychlorinated biphenyls in electric transformers, fluorescent light ballasts, caulk, and masonry joints are regulated",
+              "value": "No",
+              "source": "B-ready Methodology (1.2.1.4. - 4)"
+            },
+            {
+              "indicator": "Polychlorinated biphenyls in electric transformers, fluorescent light ballasts, caulk, and masonry joints are required to be inspected/tested by law",
+              "value": "No",
+              "source": "B-ready Methodology (1.2.1.8. - 4)"
+            }
+          ]
+        },
+        {
+          "name": "FIRE SAFETY",
+          "indicators": [
+            {
+              "indicator": "Countries with a building code integrating active and passive fire safety measures",
+              "value": "Yes",
+              "source": "B-ready Methodology (1.2.1.2. - 3)"
+            },
+            {
+              "indicator": "Countries with a building code integrating Fire prevention",
+              "value": "Yes",
+              "source": "Sub-Saharian Building regulations Report"
+            },
+            {
+              "indicator": "Countries with a building code integrating Fire resistance performance requirements",
+              "value": "Yes",
+              "source": "Sub-Saharian Building regulations Report"
+            },
+            {
+              "indicator": "Countries with a building code integrating Fire service access",
+              "value": "Yes",
+              "source": "Sub-Saharian Building regulations Report"
+            },
+            {
+              "indicator": "Countries with a building code integrating Means of access and egress",
+              "value": "Yes",
+              "source": "Sub-Saharian Building regulations Report"
+            }
+          ]
+        },
+        {
+          "name": "GENERAL",
+          "indicators": [
+            {
+              "indicator": "Clearly defined building control regulations",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Countries with Building Codes/Standards Applicable to All Constructions",
+              "value": "Yes",
+              "source": "B-ready Methodology (1.2.1.1.)"
+            },
+            {
+              "indicator": "Countries with Existing Building Control Regulations",
+              "value": "Yes",
+              "source": "Sub-Saharian Building regulations Report"
+            },
+            {
+              "indicator": "Countries with Existing Building design Regulations",
+              "value": "Yes",
+              "source": "Sub-Saharian Building regulations Report"
+            },
+            {
+              "indicator": "Countries with Existing Planning Development Regulations",
+              "value": "Yes",
+              "source": "Sub-Saharian Building regulations Report"
+            }
+          ]
+        },
+        {
+          "name": "GEO-TECHNICAL",
+          "indicators": [
+            {
+              "indicator": "Countries with a building code integrating geo-technical requirements",
+              "value": "Yes",
+              "source": "Sub-Saharian Building regulations Report"
+            },
+            {
+              "indicator": "Countries with a building code integrating Soil testing requirements according to certain criteria (eg - based on classification, strength, compressibility of soil)",
+              "value": "Yes",
+              "source": "B-ready Methodology (1.2.1.2. - 4)"
+            },
+            {
+              "indicator": "Design of foundations",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Design of retaining walls",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Site investigation requirements",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            }
+          ]
+        },
+        {
+          "name": "GREEN BUILDINGS",
+          "indicators": [
+            {
+              "indicator": "Air barrier, air leakage or air infiltration are verified as part of the energy efficiency performance standards",
+              "value": "No Data",
+              "source": "B-ready Methodology (1.2.2.3. - 7)"
+            },
+            {
+              "indicator": "Are there any incentives provided to builders in order to promote green building standards?",
+              "value": "Yes",
+              "source": "B-ready Methodology (1.2.2.4.)"
+            },
+            {
+              "indicator": "Are there legally required minimum energy efficiency performance standards in the building code or any other building regulations?",
+              "value": "Yes",
+              "source": "B-ready Methodology (1.2.2.1.)"
+            },
+            {
+              "indicator": "Countries with a building code integrating Energy and water use efficiency requirements",
+              "value": "Yes",
+              "source": "Sub-Saharian Building regulations Report"
+            },
+            {
+              "indicator": "Countries with a building code integrating Insulation and ventilation requirements",
+              "value": "Yes",
+              "source": "Sub-Saharian Building regulations Report"
+            },
+            {
+              "indicator": "Countries with natural Insulation and  Ventilation",
+              "value": "Yes",
+              "source": "Sub-Saharian Building regulations Report"
+            },
+            {
+              "indicator": "Daylighting and orientation are verified as part of the energy efficiency performance standards",
+              "value": "No Data",
+              "source": "B-ready Methodology (1.2.2.3. - 5)"
+            },
+            {
+              "indicator": "Efficiency of lighting fixtures and controls are verified as part of the energy efficiency performance standards",
+              "value": "No Data",
+              "source": "B-ready Methodology (1.2.2.3. - 10)"
+            },
+            {
+              "indicator": "Energy and water efficient design methods",
+              "value": "Yes",
+              "source": "Sub-Saharian Building regulations Report"
+            },
+            {
+              "indicator": "Energy efficiency - HVAC systems and lighting",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Energy efficiency - insulation",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Energy efficiency - natural ventilation and daylighting",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Energy efficiency - window-to-wall ratio, solar shading and reflective roofs or walls",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Glazing factors for fenestration are verified as part of the energy efficiency performance standards",
+              "value": "No Data",
+              "source": "B-ready Methodology (1.2.2.3. - 3)"
+            },
+            {
+              "indicator": "Green walls and roofs",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Heating/cooling demand calculations are verified as part of the energy efficiency performance standards",
+              "value": "No Data",
+              "source": "B-ready Methodology (1.2.2.3. - 4)"
+            },
+            {
+              "indicator": "Is proof of compliance with energy efficiency standards included as a precondition for obtaining a building permit?",
+              "value": "No",
+              "source": "B-ready Methodology (1.2.2.2.)"
+            },
+            {
+              "indicator": "Low carbon and/or recycled building materials",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Permanent shading are verified as part of the energy efficiency performance standards",
+              "value": "No Data",
+              "source": "B-ready Methodology (1.2.2.3. - 6)"
+            },
+            {
+              "indicator": "Renewable energy",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Required minimum efficiency of heating and cooling equipment and controls standards are verified as part of the energy efficiency performance standards",
+              "value": "No Data",
+              "source": "B-ready Methodology (1.2.2.3. - 8)"
+            },
+            {
+              "indicator": "Required minimum standards for efficiency of water heating equipment and controls are verified as part of the energy efficiency performance standards",
+              "value": "No Data",
+              "source": "B-ready Methodology (1.2.2.3. - 9)"
+            },
+            {
+              "indicator": "Solar heat gain calculations for building envelope are verified as part of the energy efficiency performance standards",
+              "value": "No Data",
+              "source": "B-ready Methodology (1.2.2.3. - 2)"
+            },
+            {
+              "indicator": "Thermal transmittance or insulation calculations for building envelopes are verified as part of the energy efficiency performance standards",
+              "value": "No Data",
+              "source": "B-ready Methodology (1.2.2.3. - 1)"
+            },
+            {
+              "indicator": "Water efficiency - fixtures and fittings and/or water re-use and/or collection",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            }
+          ]
+        },
+        {
+          "name": "NATURAL DISASTER",
+          "indicators": [
+            {
+              "indicator": "Concrete moment frames",
+              "value": "No",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Concrete shear walls",
+              "value": "No",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Confined masonry systems",
+              "value": "No",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Countries with Flood Mitigation and Protection System related standards",
+              "value": "Yes",
+              "source": "Sub-Saharian Building regulations Report"
+            },
+            {
+              "indicator": "Countries with Hurricane / wind actions related standards",
+              "value": "Yes",
+              "source": "Sub-Saharian Building regulations Report"
+            },
+            {
+              "indicator": "Countries with Landslides related standards",
+              "value": "Yes",
+              "source": "Sub-Saharian Building regulations Report"
+            },
+            {
+              "indicator": "Countries with natural disaster resistant construction related standards",
+              "value": "Yes",
+              "source": "B-ready Methodology (1.2.1.2. - 1)"
+            },
+            {
+              "indicator": "Countries with Seismic Actions related standards",
+              "value": "Yes",
+              "source": "Sub-Saharian Building regulations Report"
+            },
+            {
+              "indicator": "Design of advanced systems (base isolation, dampers)",
+              "value": "No",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Design of non structural components",
+              "value": "No",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Design of roof overhangs/roof cladding",
+              "value": "No",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Diaphragm design",
+              "value": "No",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Drift limits",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Ductibility requiremetns and factors",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Flood resistant structural and non-structural materials",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Limitations on occupied zones below the design flood level",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Requirements for the design of vents, valves or other openings\nin the walls of enclosed spaces below the design flood level to\nequalize lateral water pressures",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Requirements related to building regularity",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Requirements to design façade cladding and appendages to resist strong winds",
+              "value": "No",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Requirements to design façade to resist damage from windborne\ndebris",
+              "value": "No",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Requirements to locate critical equipment and/or services\nabove design flood level",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Steel braced frames",
+              "value": "No Data",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Steel moment resisting frame",
+              "value": "No Data",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Timber lateral resisting systems",
+              "value": "No Data",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Wind design for tall buildings/dynamic procedures",
+              "value": "No",
+              "source": "Global Assessment of Building Code"
+            }
+          ]
+        },
+        {
+          "name": "STRUCTURAL STABILITY",
+          "indicators": [
+            {
+              "indicator": "Aspects related with Bamboo",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Aspects related with Confined masonry systems",
+              "value": "No",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Aspects related with Earth",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Aspects related with Reinforced masonry",
+              "value": "No",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Aspects related with reinforceed concrete",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Aspects related with Structural steel",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Aspects related with Timber",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Aspects related with Unreinforced masonry (URM)",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Countries with a building code integrating aspects related with structural strength (materials to be used, such as wood, concrete, tubular or masonry)",
+              "value": "Yes",
+              "source": "B-ready Methodology (1.2.1.2. - 5)"
+            },
+            {
+              "indicator": "Countries with a building code integrating Material requirements (e.g., strength, testing quality, etc.)",
+              "value": "Yes",
+              "source": "Sub-Saharian Building regulations Report"
+            },
+            {
+              "indicator": "Countries with a building code integrating Structural Design and verification requirements for normal and expected loading",
+              "value": "Yes",
+              "source": "Sub-Saharian Building regulations Report"
+            },
+            {
+              "indicator": "Dead and live loads specified",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Importance or risk classification of buildings",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Load combinations",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Planning and zoning regulation aspects",
+      "topics": [
+        {
+          "name": "HAZARD",
+          "indicators": [
+            {
+              "indicator": "Countries with a map that identify Areas in which Building is Not Permitted due to Natural Hazards",
+              "value": "No Data",
+              "source": "B-ready Methodology (1.2.3.3.)"
+            },
+            {
+              "indicator": "Countries with hazard maps that identify minimum separation between residential and hazardous occupancies",
+              "value": "No Data",
+              "source": "B-ready Methodology (1.2.3.4.)"
+            }
+          ]
+        },
+        {
+          "name": "PLANNING",
+          "indicators": [
+            {
+              "indicator": "Countries with an updated  City Master Plan (for the main city)",
+              "value": "Yes",
+              "source": "B-ready Methodology (2.3.2.6.)"
+            },
+            {
+              "indicator": "Countries with maps that identify areas in which building is not permitted in relation to natural resources",
+              "value": "No",
+              "source": "B-ready Methodology (1.2.3.5.)"
+            },
+            {
+              "indicator": "Countries with requirements for trunk infrastructure service access (water, electricity, sanitation)",
+              "value": "Yes",
+              "source": "B-ready Methodology (1.2.3.1.)"
+            }
+          ]
+        },
+        {
+          "name": "ZONING",
+          "indicators": [
+            {
+              "indicator": "Countries with a map that identify areas allocated to residential, commercial, agricultural, recreational, public/institutional, mixed use",
+              "value": "Yes",
+              "source": "B-ready Methodology (1.2.3.2.)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Transparency and access to information",
+      "topics": [
+        {
+          "name": "ACCESSIBILITY OF REGULATIONS",
+          "indicators": [
+            {
+              "indicator": "Are planning and building control regulations publicly accessible?",
+              "value": "Yes",
+              "source": "B-ready Methodology (2.3.2.1.)"
+            },
+            {
+              "indicator": "Are spatial plans and zoning requirements available to all stakeholders in the measured city in the form of a Geographic Information System (GIS) or other spatial data platforms?",
+              "value": "1",
+              "source": "B-ready Methodology (2.2.2.1.)"
+            },
+            {
+              "indicator": "Information regarding the building control processes is accessible to the public",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            }
+          ]
+        },
+        {
+          "name": "BUILDING PERMIT ONLINE SYSTEM",
+          "indicators": [
+            {
+              "indicator": "An online approval system is available in the country",
+              "value": "Yes",
+              "source": "Global Assessment of Building Code"
+            },
+            {
+              "indicator": "Does the platform allow auto-generated checklist of requirements for each step of plan approval",
+              "value": "Yes",
+              "source": "B-ready Methodology (2.1.4.2. - 5)"
+            },
+            {
+              "indicator": "Does the platform allow Online communication",
+              "value": "Yes",
+              "source": "B-ready Methodology (2.1.4.2. - 2)"
+            },
+            {
+              "indicator": "Does the platform allow Online notification",
+              "value": "Yes",
+              "source": "B-ready Methodology (2.1.4.2. - 3)"
+            },
+            {
+              "indicator": "Does the platform allow Online payments",
+              "value": "Yes",
+              "source": "B-ready Methodology (2.1.4.2. - 1)"
+            },
+            {
+              "indicator": "Does the platform allow Online submission",
+              "value": "Yes",
+              "source": "B-ready Methodology (2.1.4.2. - 4)"
+            },
+            {
+              "indicator": "Is the applicable fee schedule for all types of construction available online and up to date?",
+              "value": "1",
+              "source": "B-ready Methodology (2.3.2.4.)"
+            },
+            {
+              "indicator": "Is there an electronic system is available for submitting and issuing Building permits",
+              "value": "Yes",
+              "source": "B-ready Methodology (2.1.4.3. - 1)"
+            },
+            {
+              "indicator": "Is there an electronic system is available for submitting and issuing Occupancy permits",
+              "value": "Yes",
+              "source": "B-ready Methodology (2.1.4.3. - 2)"
+            },
+            {
+              "indicator": "Is there an online platform for issuing building authorizations in the measured city?",
+              "value": "Yes",
+              "source": "B-ready Methodology (2.1.4.1.)"
+            }
+          ]
+        },
+        {
+          "name": "DISPUTE RESOLUTION",
+          "indicators": [
+            {
+              "indicator": "Can final decisions on building permits be disputed online?",
+              "value": "No",
+              "source": "B-ready Methodology (2.1.4.4.)"
+            },
+            {
+              "indicator": "Dispute mechanisme in place",
+              "value": "No",
+              "source": "Sub-Saharian Building regulations Report"
+            },
+            {
+              "indicator": "Does the building regulation /code/standard have any provisions to dispute the decision of the building authority?",
+              "value": "No",
+              "source": "B-ready Methodology (1.2.1.11.)"
+            },
+            {
+              "indicator": "The building control framework includes a dispute resolution mechanism",
+              "value": "Partial",
+              "source": "Global Assessment of Building Code"
+            }
+          ]
+        },
+        {
+          "name": "GIS",
+          "indicators": [
+            {
+              "indicator": "Are the GIS and/or national spatial platforms integrated between the permit-issuing agency and other stakeholder agencies (i.e., cadaster, land registries, municipal departments, utility service providers, etc.)?",
+              "value": "1",
+              "source": "B-ready Methodology (2.2.2.2.)"
+            },
+            {
+              "indicator": "Is there a Geographic Information System used by the land administration agency in the measured city?",
+              "value": "Yes",
+              "source": "B-ready Methodology (2.2.1.3.)"
+            }
+          ]
+        },
+        {
+          "name": "ONLINE REQUIREMENTS",
+          "indicators": [
+            {
+              "indicator": "Are the requirements to obtain any type of building related permits published online?",
+              "value": "Yes",
+              "source": "B-ready Methodology (2.3.2.3.)"
+            },
+            {
+              "indicator": "List of required documents necessary to obtain a building permit (i.e., land ownership certificate, types of drawings and plans, etc.)",
+              "value": "Yes",
+              "source": "B-ready Methodology (2.3.2.2. - 2)"
+            },
+            {
+              "indicator": "List of required documents necessary to obtain an occupancy permit",
+              "value": "Yes",
+              "source": "B-ready Methodology (2.3.2.2. - 3)"
+            },
+            {
+              "indicator": "List of required pre-approvals of the drawings/plans by the relevant agencies (i.e., electrical, water, sewerage, environmental etc.)",
+              "value": "Yes",
+              "source": "B-ready Methodology (2.3.2.2. - 1)"
+            }
+          ]
+        },
+        {
+          "name": "STATISTICS",
+          "indicators": [
+            {
+              "indicator": "Are there official, updated and publicly available online statistics tracking the number of issued building permits?",
+              "value": "No",
+              "source": "B-ready Methodology (2.3.2.5.)"
+            }
+          ]
+        },
+        {
+          "name": "TIME AND COSTS",
+          "indicators": [
+            {
+              "indicator": "How many days did it take to obtain a construction-related permit from the day of the application to the day the permit was granted?",
+              "value": "28",
+              "source": "B-ready Methodology (3.2.1.1.)"
+            },
+            {
+              "indicator": "What is the total cost to complete the entire process of obtaining both a building permit for a commercial property - office building type (in local currency)?",
+              "value": "8948 USD",
+              "source": "B-ready Methodology (3.2.3.1.)"
+            },
+            {
+              "indicator": "What is the total time to complete the entire process to obtain a building permit for a commercial property - office building type (calendar days)?",
+              "value": "45",
+              "source": "B-ready Methodology (3.2.2.1.)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "flat_indicators": [
+    {
+      "theme": "Building Control aspects",
+      "topic": "CERTIFICATION OF PROFESSIONALS",
+      "indicator": "The country has professional certification and registration mechanisms",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building Control aspects",
+      "topic": "GENERAL",
+      "indicator": "Clearly defined building control regulations",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building Control aspects",
+      "topic": "GENERAL",
+      "indicator": "Type of jurisdiction for administration of building control regulations",
+      "value": "Hybrid Approach",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building Control aspects",
+      "topic": "INSPECTIONS",
+      "indicator": "Are Phased inspections required by law to be carried out during construction?",
+      "value": "Yes",
+      "source": "B-ready Methodology (1.2.1.6. - 3)"
+    },
+    {
+      "theme": "Building Control aspects",
+      "topic": "INSPECTIONS",
+      "indicator": "Are random/unscheduled inspections required by law to be carried out during construction?",
+      "value": "Yes",
+      "source": "B-ready Methodology (1.2.1.6. - 2)"
+    },
+    {
+      "theme": "Building Control aspects",
+      "topic": "INSPECTIONS",
+      "indicator": "Are Risk-based type inspections required by law to be carried out during construction?",
+      "value": "No Data",
+      "source": "B-ready Methodology (1.2.1.6. - 4)"
+    },
+    {
+      "theme": "Building Control aspects",
+      "topic": "INSPECTIONS",
+      "indicator": "Are technical inspections for structural safety (if any) required by law to be carried out during construction?",
+      "value": "No",
+      "source": "B-ready Methodology (1.2.1.6. - 1)"
+    },
+    {
+      "theme": "Building Control aspects",
+      "topic": "INSPECTIONS",
+      "indicator": "The building control framework integrates inspections by the authority in charge during the construction process",
+      "value": "Partial",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building Control aspects",
+      "topic": "RESPONSABILITY FOR COMPLIANCE",
+      "indicator": "According to the law, is a private and external firms of certified architects and/or civil engineers (third party professionals to be hired by the builder) responsible for verifying compliance of building plans with existing building regulations?",
+      "value": "Yes",
+      "source": "B-ready Methodology (1.2.1.5. - 2)"
+    },
+    {
+      "theme": "Building Control aspects",
+      "topic": "RESPONSABILITY FOR COMPLIANCE",
+      "indicator": "According to the law, is a Public agency (somebody other than an architect or engineer) responsible for verifying compliance of building plans with existing building regulations?",
+      "value": "No",
+      "source": "B-ready Methodology (1.2.1.5. - 4)"
+    },
+    {
+      "theme": "Building Control aspects",
+      "topic": "RESPONSABILITY FOR COMPLIANCE",
+      "indicator": "According to the law, is the construction company held liable for structural defects or problems once the building is in use?",
+      "value": "Yes",
+      "source": "B-ready Methodology (1.2.1.9.)"
+    },
+    {
+      "theme": "Building Control aspects",
+      "topic": "RESPONSABILITY FOR COMPLIANCE",
+      "indicator": "According to the law, is the professional or agency conducting technical inspections during construction held liable for structural defects or problems once the building is in use?",
+      "value": "Yes",
+      "source": "B-ready Methodology (1.2.1.9.)"
+    },
+    {
+      "theme": "Building Control aspects",
+      "topic": "RESPONSABILITY FOR COMPLIANCE",
+      "indicator": "According to the law, is the public agency (i.e., technical department of the municipality) responsible for verifying compliance of building plans with existing building regulations?",
+      "value": "Yes",
+      "source": "B-ready Methodology (1.2.1.5. - 1)"
+    },
+    {
+      "theme": "Building Control aspects",
+      "topic": "RESPONSABILITY FOR COMPLIANCE",
+      "indicator": "According to the law, the architect/engineer who prepared the plans shall submit an attestation to the permit-issuing agency ?",
+      "value": "Yes",
+      "source": "B-ready Methodology (1.2.1.5. - 3)"
+    },
+    {
+      "theme": "Building Control aspects",
+      "topic": "RESPONSABILITY FOR COMPLIANCE",
+      "indicator": "If there are structural problems in a building once it is in use, are the responsible architects or engineers legally held liable according to the law?",
+      "value": "Yes",
+      "source": "B-ready Methodology (1.2.1.9.)"
+    },
+    {
+      "theme": "Building Control aspects",
+      "topic": "RESPONSABILITY FOR COMPLIANCE",
+      "indicator": "Is liability for structural defects in the measured city defined by law once a building is in use or occupied?",
+      "value": "1",
+      "source": "B-ready Methodology (1.2.1.9.)"
+    },
+    {
+      "theme": "Building Control aspects",
+      "topic": "TECHNICAL SUPERVISION",
+      "indicator": "Being a registered member of the order (association) of architects or civil engineers  is legally required to conduct technical supervisions/inspections of construction projects?",
+      "value": "Yes",
+      "source": "B-ready Methodology (1.2.1.10. - 3)"
+    },
+    {
+      "theme": "Building Control aspects",
+      "topic": "TECHNICAL SUPERVISION",
+      "indicator": "Being an accredited architect or engineer is legally required to conduct technical supervisions/inspections of construction projects?",
+      "value": "Yes",
+      "source": "B-ready Methodology (1.2.1.10. - 1)"
+    },
+    {
+      "theme": "Building Control aspects",
+      "topic": "TECHNICAL SUPERVISION",
+      "indicator": "Having a minimum number of years of practical experience is legally required to conduct technical supervisions/inspections of construction projects?",
+      "value": "No Data",
+      "source": "B-ready Methodology (1.2.1.10. - 2)"
+    },
+    {
+      "theme": "Building Control aspects",
+      "topic": "TECHNICAL SUPERVISION",
+      "indicator": "Having to pass a qualification examis legally required to conduct technical supervisions/inspections of construction projects?",
+      "value": "Yes",
+      "source": "B-ready Methodology (1.2.1.10. - 4)"
+    },
+    {
+      "theme": "Building Control aspects",
+      "topic": "ZONING AND PLANNING REGULATIONS",
+      "indicator": "Are there clear defined steps to modifying the zoning/land use plan in the measured city?",
+      "value": "Yes",
+      "source": "B-ready Methodology (2.3.2.7.)"
+    },
+    {
+      "theme": "Building Control aspects",
+      "topic": "ZONING AND PLANNING REGULATIONS",
+      "indicator": "How is adherence to zoning regulations verified before submitting building permit applications in the measured city ?",
+      "value": "1",
+      "source": "B-ready Methodology (2.3.2.8.)"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "ACCESSIBILITY",
+      "indicator": "Building facilities (sanitary or other)",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "ACCESSIBILITY",
+      "indicator": "Building fixtures and fittings",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "ACCESSIBILITY",
+      "indicator": "Countries with a building code integrating requirements Accessibility and usability of internal facilities",
+      "value": "Yes",
+      "source": "Sub-Saharian Building regulations Report"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "ACCESSIBILITY",
+      "indicator": "Countries with a building code integrating requirements Fixture and signals",
+      "value": "Yes",
+      "source": "Sub-Saharian Building regulations Report"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "ACCESSIBILITY",
+      "indicator": "Countries with a building code integrating requirements for Access route and means",
+      "value": "Yes",
+      "source": "Sub-Saharian Building regulations Report"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "ACCESSIBILITY",
+      "indicator": "Entrances, doors, and lobbies",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "ACCESSIBILITY",
+      "indicator": "Evacuation and safe egress",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "ACCESSIBILITY",
+      "indicator": "External environment",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "ACCESSIBILITY",
+      "indicator": "Horizontal and vertical circulatio",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "BUILDING CLASSIFICATION",
+      "indicator": "Countries with a building code integrating building classification according to certain criteria (e.g., usage; size)",
+      "value": "Yes",
+      "source": "B-ready Methodology (1.2.1.2. - 2)"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "BUILDING CLASSIFICATION",
+      "indicator": "Countries with a building code integrating Height and areas limitations based on the type of construction",
+      "value": "Yes",
+      "source": "Sub-Saharian Building regulations Report"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "BUILDING CLASSIFICATION",
+      "indicator": "Countries with a building code integrating Special considerations for specific building types",
+      "value": "No",
+      "source": "Sub-Saharian Building regulations Report"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "BUILDING CLASSIFICATION",
+      "indicator": "Countries with a building code integrating Use and occupancy classifications",
+      "value": "Yes",
+      "source": "Sub-Saharian Building regulations Report"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "BUILDING CLASSIFICATION",
+      "indicator": "The building control process integrates a tiered system of building categories to determine application requirements and allocate human resources",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "CONSTRUCTION MATERIALS",
+      "indicator": "Asbestos are regulated",
+      "value": "Yes",
+      "source": "B-ready Methodology (1.2.1.4. - 1)"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "CONSTRUCTION MATERIALS",
+      "indicator": "Asbestos are required to be inspected/tested by law",
+      "value": "Yes",
+      "source": "B-ready Methodology (1.2.1.8. - 1)"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "CONSTRUCTION MATERIALS",
+      "indicator": "Does the regulatory framework require permits for the handling, removal, and disposal of regulated construction materials that pose health risks?",
+      "value": "Yes",
+      "source": "B-ready Methodology (1.2.1.3.)"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "CONSTRUCTION MATERIALS",
+      "indicator": "Lead-containing pipes, components, paints are required to be inspected/tested by law",
+      "value": "No",
+      "source": "B-ready Methodology (1.2.1.8. - 2)"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "CONSTRUCTION MATERIALS",
+      "indicator": "Lead-containing pipes, components, paints are required to be inspected/tested by law are regulated",
+      "value": "No",
+      "source": "B-ready Methodology (1.2.1.4. - 2)"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "CONSTRUCTION MATERIALS",
+      "indicator": "Mercury-containing fluorescent lamps, thermostats, and electric devices are regulated",
+      "value": "No",
+      "source": "B-ready Methodology (1.2.1.4. - 3)"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "CONSTRUCTION MATERIALS",
+      "indicator": "Mercury-containing fluorescent lamps, thermostats, and electric devices are required to be inspected/tested by law",
+      "value": "No",
+      "source": "B-ready Methodology (1.2.1.8. - 3)"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "CONSTRUCTION MATERIALS",
+      "indicator": "Polychlorinated biphenyls in electric transformers, fluorescent light ballasts, caulk, and masonry joints are regulated",
+      "value": "No",
+      "source": "B-ready Methodology (1.2.1.4. - 4)"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "CONSTRUCTION MATERIALS",
+      "indicator": "Polychlorinated biphenyls in electric transformers, fluorescent light ballasts, caulk, and masonry joints are required to be inspected/tested by law",
+      "value": "No",
+      "source": "B-ready Methodology (1.2.1.8. - 4)"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "FIRE SAFETY",
+      "indicator": "Countries with a building code integrating active and passive fire safety measures",
+      "value": "Yes",
+      "source": "B-ready Methodology (1.2.1.2. - 3)"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "FIRE SAFETY",
+      "indicator": "Countries with a building code integrating Fire prevention",
+      "value": "Yes",
+      "source": "Sub-Saharian Building regulations Report"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "FIRE SAFETY",
+      "indicator": "Countries with a building code integrating Fire resistance performance requirements",
+      "value": "Yes",
+      "source": "Sub-Saharian Building regulations Report"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "FIRE SAFETY",
+      "indicator": "Countries with a building code integrating Fire service access",
+      "value": "Yes",
+      "source": "Sub-Saharian Building regulations Report"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "FIRE SAFETY",
+      "indicator": "Countries with a building code integrating Means of access and egress",
+      "value": "Yes",
+      "source": "Sub-Saharian Building regulations Report"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GENERAL",
+      "indicator": "Clearly defined building control regulations",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GENERAL",
+      "indicator": "Countries with Building Codes/Standards Applicable to All Constructions",
+      "value": "Yes",
+      "source": "B-ready Methodology (1.2.1.1.)"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GENERAL",
+      "indicator": "Countries with Existing Building Control Regulations",
+      "value": "Yes",
+      "source": "Sub-Saharian Building regulations Report"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GENERAL",
+      "indicator": "Countries with Existing Building design Regulations",
+      "value": "Yes",
+      "source": "Sub-Saharian Building regulations Report"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GENERAL",
+      "indicator": "Countries with Existing Planning Development Regulations",
+      "value": "Yes",
+      "source": "Sub-Saharian Building regulations Report"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GEO-TECHNICAL",
+      "indicator": "Countries with a building code integrating geo-technical requirements",
+      "value": "Yes",
+      "source": "Sub-Saharian Building regulations Report"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GEO-TECHNICAL",
+      "indicator": "Countries with a building code integrating Soil testing requirements according to certain criteria (eg - based on classification, strength, compressibility of soil)",
+      "value": "Yes",
+      "source": "B-ready Methodology (1.2.1.2. - 4)"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GEO-TECHNICAL",
+      "indicator": "Design of foundations",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GEO-TECHNICAL",
+      "indicator": "Design of retaining walls",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GEO-TECHNICAL",
+      "indicator": "Site investigation requirements",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GREEN BUILDINGS",
+      "indicator": "Air barrier, air leakage or air infiltration are verified as part of the energy efficiency performance standards",
+      "value": "No Data",
+      "source": "B-ready Methodology (1.2.2.3. - 7)"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GREEN BUILDINGS",
+      "indicator": "Are there any incentives provided to builders in order to promote green building standards?",
+      "value": "Yes",
+      "source": "B-ready Methodology (1.2.2.4.)"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GREEN BUILDINGS",
+      "indicator": "Are there legally required minimum energy efficiency performance standards in the building code or any other building regulations?",
+      "value": "Yes",
+      "source": "B-ready Methodology (1.2.2.1.)"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GREEN BUILDINGS",
+      "indicator": "Countries with a building code integrating Energy and water use efficiency requirements",
+      "value": "Yes",
+      "source": "Sub-Saharian Building regulations Report"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GREEN BUILDINGS",
+      "indicator": "Countries with a building code integrating Insulation and ventilation requirements",
+      "value": "Yes",
+      "source": "Sub-Saharian Building regulations Report"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GREEN BUILDINGS",
+      "indicator": "Countries with natural Insulation and  Ventilation",
+      "value": "Yes",
+      "source": "Sub-Saharian Building regulations Report"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GREEN BUILDINGS",
+      "indicator": "Daylighting and orientation are verified as part of the energy efficiency performance standards",
+      "value": "No Data",
+      "source": "B-ready Methodology (1.2.2.3. - 5)"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GREEN BUILDINGS",
+      "indicator": "Efficiency of lighting fixtures and controls are verified as part of the energy efficiency performance standards",
+      "value": "No Data",
+      "source": "B-ready Methodology (1.2.2.3. - 10)"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GREEN BUILDINGS",
+      "indicator": "Energy and water efficient design methods",
+      "value": "Yes",
+      "source": "Sub-Saharian Building regulations Report"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GREEN BUILDINGS",
+      "indicator": "Energy efficiency - HVAC systems and lighting",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GREEN BUILDINGS",
+      "indicator": "Energy efficiency - insulation",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GREEN BUILDINGS",
+      "indicator": "Energy efficiency - natural ventilation and daylighting",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GREEN BUILDINGS",
+      "indicator": "Energy efficiency - window-to-wall ratio, solar shading and reflective roofs or walls",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GREEN BUILDINGS",
+      "indicator": "Glazing factors for fenestration are verified as part of the energy efficiency performance standards",
+      "value": "No Data",
+      "source": "B-ready Methodology (1.2.2.3. - 3)"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GREEN BUILDINGS",
+      "indicator": "Green walls and roofs",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GREEN BUILDINGS",
+      "indicator": "Heating/cooling demand calculations are verified as part of the energy efficiency performance standards",
+      "value": "No Data",
+      "source": "B-ready Methodology (1.2.2.3. - 4)"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GREEN BUILDINGS",
+      "indicator": "Is proof of compliance with energy efficiency standards included as a precondition for obtaining a building permit?",
+      "value": "No",
+      "source": "B-ready Methodology (1.2.2.2.)"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GREEN BUILDINGS",
+      "indicator": "Low carbon and/or recycled building materials",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GREEN BUILDINGS",
+      "indicator": "Permanent shading are verified as part of the energy efficiency performance standards",
+      "value": "No Data",
+      "source": "B-ready Methodology (1.2.2.3. - 6)"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GREEN BUILDINGS",
+      "indicator": "Renewable energy",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GREEN BUILDINGS",
+      "indicator": "Required minimum efficiency of heating and cooling equipment and controls standards are verified as part of the energy efficiency performance standards",
+      "value": "No Data",
+      "source": "B-ready Methodology (1.2.2.3. - 8)"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GREEN BUILDINGS",
+      "indicator": "Required minimum standards for efficiency of water heating equipment and controls are verified as part of the energy efficiency performance standards",
+      "value": "No Data",
+      "source": "B-ready Methodology (1.2.2.3. - 9)"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GREEN BUILDINGS",
+      "indicator": "Solar heat gain calculations for building envelope are verified as part of the energy efficiency performance standards",
+      "value": "No Data",
+      "source": "B-ready Methodology (1.2.2.3. - 2)"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GREEN BUILDINGS",
+      "indicator": "Thermal transmittance or insulation calculations for building envelopes are verified as part of the energy efficiency performance standards",
+      "value": "No Data",
+      "source": "B-ready Methodology (1.2.2.3. - 1)"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "GREEN BUILDINGS",
+      "indicator": "Water efficiency - fixtures and fittings and/or water re-use and/or collection",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "NATURAL DISASTER",
+      "indicator": "Concrete moment frames",
+      "value": "No",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "NATURAL DISASTER",
+      "indicator": "Concrete shear walls",
+      "value": "No",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "NATURAL DISASTER",
+      "indicator": "Confined masonry systems",
+      "value": "No",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "NATURAL DISASTER",
+      "indicator": "Countries with Flood Mitigation and Protection System related standards",
+      "value": "Yes",
+      "source": "Sub-Saharian Building regulations Report"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "NATURAL DISASTER",
+      "indicator": "Countries with Hurricane / wind actions related standards",
+      "value": "Yes",
+      "source": "Sub-Saharian Building regulations Report"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "NATURAL DISASTER",
+      "indicator": "Countries with Landslides related standards",
+      "value": "Yes",
+      "source": "Sub-Saharian Building regulations Report"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "NATURAL DISASTER",
+      "indicator": "Countries with natural disaster resistant construction related standards",
+      "value": "Yes",
+      "source": "B-ready Methodology (1.2.1.2. - 1)"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "NATURAL DISASTER",
+      "indicator": "Countries with Seismic Actions related standards",
+      "value": "Yes",
+      "source": "Sub-Saharian Building regulations Report"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "NATURAL DISASTER",
+      "indicator": "Design of advanced systems (base isolation, dampers)",
+      "value": "No",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "NATURAL DISASTER",
+      "indicator": "Design of non structural components",
+      "value": "No",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "NATURAL DISASTER",
+      "indicator": "Design of roof overhangs/roof cladding",
+      "value": "No",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "NATURAL DISASTER",
+      "indicator": "Diaphragm design",
+      "value": "No",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "NATURAL DISASTER",
+      "indicator": "Drift limits",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "NATURAL DISASTER",
+      "indicator": "Ductibility requiremetns and factors",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "NATURAL DISASTER",
+      "indicator": "Flood resistant structural and non-structural materials",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "NATURAL DISASTER",
+      "indicator": "Limitations on occupied zones below the design flood level",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "NATURAL DISASTER",
+      "indicator": "Requirements for the design of vents, valves or other openings\nin the walls of enclosed spaces below the design flood level to\nequalize lateral water pressures",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "NATURAL DISASTER",
+      "indicator": "Requirements related to building regularity",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "NATURAL DISASTER",
+      "indicator": "Requirements to design façade cladding and appendages to resist strong winds",
+      "value": "No",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "NATURAL DISASTER",
+      "indicator": "Requirements to design façade to resist damage from windborne\ndebris",
+      "value": "No",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "NATURAL DISASTER",
+      "indicator": "Requirements to locate critical equipment and/or services\nabove design flood level",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "NATURAL DISASTER",
+      "indicator": "Steel braced frames",
+      "value": "No Data",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "NATURAL DISASTER",
+      "indicator": "Steel moment resisting frame",
+      "value": "No Data",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "NATURAL DISASTER",
+      "indicator": "Timber lateral resisting systems",
+      "value": "No Data",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "NATURAL DISASTER",
+      "indicator": "Wind design for tall buildings/dynamic procedures",
+      "value": "No",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "STRUCTURAL STABILITY",
+      "indicator": "Aspects related with Bamboo",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "STRUCTURAL STABILITY",
+      "indicator": "Aspects related with Confined masonry systems",
+      "value": "No",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "STRUCTURAL STABILITY",
+      "indicator": "Aspects related with Earth",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "STRUCTURAL STABILITY",
+      "indicator": "Aspects related with Reinforced masonry",
+      "value": "No",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "STRUCTURAL STABILITY",
+      "indicator": "Aspects related with reinforceed concrete",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "STRUCTURAL STABILITY",
+      "indicator": "Aspects related with Structural steel",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "STRUCTURAL STABILITY",
+      "indicator": "Aspects related with Timber",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "STRUCTURAL STABILITY",
+      "indicator": "Aspects related with Unreinforced masonry (URM)",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "STRUCTURAL STABILITY",
+      "indicator": "Countries with a building code integrating aspects related with structural strength (materials to be used, such as wood, concrete, tubular or masonry)",
+      "value": "Yes",
+      "source": "B-ready Methodology (1.2.1.2. - 5)"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "STRUCTURAL STABILITY",
+      "indicator": "Countries with a building code integrating Material requirements (e.g., strength, testing quality, etc.)",
+      "value": "Yes",
+      "source": "Sub-Saharian Building regulations Report"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "STRUCTURAL STABILITY",
+      "indicator": "Countries with a building code integrating Structural Design and verification requirements for normal and expected loading",
+      "value": "Yes",
+      "source": "Sub-Saharian Building regulations Report"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "STRUCTURAL STABILITY",
+      "indicator": "Dead and live loads specified",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "STRUCTURAL STABILITY",
+      "indicator": "Importance or risk classification of buildings",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Building design standards",
+      "topic": "STRUCTURAL STABILITY",
+      "indicator": "Load combinations",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Planning and zoning regulation aspects",
+      "topic": "HAZARD",
+      "indicator": "Countries with a map that identify Areas in which Building is Not Permitted due to Natural Hazards",
+      "value": "No Data",
+      "source": "B-ready Methodology (1.2.3.3.)"
+    },
+    {
+      "theme": "Planning and zoning regulation aspects",
+      "topic": "HAZARD",
+      "indicator": "Countries with hazard maps that identify minimum separation between residential and hazardous occupancies",
+      "value": "No Data",
+      "source": "B-ready Methodology (1.2.3.4.)"
+    },
+    {
+      "theme": "Planning and zoning regulation aspects",
+      "topic": "PLANNING",
+      "indicator": "Countries with an updated  City Master Plan (for the main city)",
+      "value": "Yes",
+      "source": "B-ready Methodology (2.3.2.6.)"
+    },
+    {
+      "theme": "Planning and zoning regulation aspects",
+      "topic": "PLANNING",
+      "indicator": "Countries with maps that identify areas in which building is not permitted in relation to natural resources",
+      "value": "No",
+      "source": "B-ready Methodology (1.2.3.5.)"
+    },
+    {
+      "theme": "Planning and zoning regulation aspects",
+      "topic": "PLANNING",
+      "indicator": "Countries with requirements for trunk infrastructure service access (water, electricity, sanitation)",
+      "value": "Yes",
+      "source": "B-ready Methodology (1.2.3.1.)"
+    },
+    {
+      "theme": "Planning and zoning regulation aspects",
+      "topic": "ZONING",
+      "indicator": "Countries with a map that identify areas allocated to residential, commercial, agricultural, recreational, public/institutional, mixed use",
+      "value": "Yes",
+      "source": "B-ready Methodology (1.2.3.2.)"
+    },
+    {
+      "theme": "Transparency and access to information",
+      "topic": "ACCESSIBILITY OF REGULATIONS",
+      "indicator": "Are planning and building control regulations publicly accessible?",
+      "value": "Yes",
+      "source": "B-ready Methodology (2.3.2.1.)"
+    },
+    {
+      "theme": "Transparency and access to information",
+      "topic": "ACCESSIBILITY OF REGULATIONS",
+      "indicator": "Are spatial plans and zoning requirements available to all stakeholders in the measured city in the form of a Geographic Information System (GIS) or other spatial data platforms?",
+      "value": "1",
+      "source": "B-ready Methodology (2.2.2.1.)"
+    },
+    {
+      "theme": "Transparency and access to information",
+      "topic": "ACCESSIBILITY OF REGULATIONS",
+      "indicator": "Information regarding the building control processes is accessible to the public",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Transparency and access to information",
+      "topic": "BUILDING PERMIT ONLINE SYSTEM",
+      "indicator": "An online approval system is available in the country",
+      "value": "Yes",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Transparency and access to information",
+      "topic": "BUILDING PERMIT ONLINE SYSTEM",
+      "indicator": "Does the platform allow auto-generated checklist of requirements for each step of plan approval",
+      "value": "Yes",
+      "source": "B-ready Methodology (2.1.4.2. - 5)"
+    },
+    {
+      "theme": "Transparency and access to information",
+      "topic": "BUILDING PERMIT ONLINE SYSTEM",
+      "indicator": "Does the platform allow Online communication",
+      "value": "Yes",
+      "source": "B-ready Methodology (2.1.4.2. - 2)"
+    },
+    {
+      "theme": "Transparency and access to information",
+      "topic": "BUILDING PERMIT ONLINE SYSTEM",
+      "indicator": "Does the platform allow Online notification",
+      "value": "Yes",
+      "source": "B-ready Methodology (2.1.4.2. - 3)"
+    },
+    {
+      "theme": "Transparency and access to information",
+      "topic": "BUILDING PERMIT ONLINE SYSTEM",
+      "indicator": "Does the platform allow Online payments",
+      "value": "Yes",
+      "source": "B-ready Methodology (2.1.4.2. - 1)"
+    },
+    {
+      "theme": "Transparency and access to information",
+      "topic": "BUILDING PERMIT ONLINE SYSTEM",
+      "indicator": "Does the platform allow Online submission",
+      "value": "Yes",
+      "source": "B-ready Methodology (2.1.4.2. - 4)"
+    },
+    {
+      "theme": "Transparency and access to information",
+      "topic": "BUILDING PERMIT ONLINE SYSTEM",
+      "indicator": "Is the applicable fee schedule for all types of construction available online and up to date?",
+      "value": "1",
+      "source": "B-ready Methodology (2.3.2.4.)"
+    },
+    {
+      "theme": "Transparency and access to information",
+      "topic": "BUILDING PERMIT ONLINE SYSTEM",
+      "indicator": "Is there an electronic system is available for submitting and issuing Building permits",
+      "value": "Yes",
+      "source": "B-ready Methodology (2.1.4.3. - 1)"
+    },
+    {
+      "theme": "Transparency and access to information",
+      "topic": "BUILDING PERMIT ONLINE SYSTEM",
+      "indicator": "Is there an electronic system is available for submitting and issuing Occupancy permits",
+      "value": "Yes",
+      "source": "B-ready Methodology (2.1.4.3. - 2)"
+    },
+    {
+      "theme": "Transparency and access to information",
+      "topic": "BUILDING PERMIT ONLINE SYSTEM",
+      "indicator": "Is there an online platform for issuing building authorizations in the measured city?",
+      "value": "Yes",
+      "source": "B-ready Methodology (2.1.4.1.)"
+    },
+    {
+      "theme": "Transparency and access to information",
+      "topic": "DISPUTE RESOLUTION",
+      "indicator": "Can final decisions on building permits be disputed online?",
+      "value": "No",
+      "source": "B-ready Methodology (2.1.4.4.)"
+    },
+    {
+      "theme": "Transparency and access to information",
+      "topic": "DISPUTE RESOLUTION",
+      "indicator": "Dispute mechanisme in place",
+      "value": "No",
+      "source": "Sub-Saharian Building regulations Report"
+    },
+    {
+      "theme": "Transparency and access to information",
+      "topic": "DISPUTE RESOLUTION",
+      "indicator": "Does the building regulation /code/standard have any provisions to dispute the decision of the building authority?",
+      "value": "No",
+      "source": "B-ready Methodology (1.2.1.11.)"
+    },
+    {
+      "theme": "Transparency and access to information",
+      "topic": "DISPUTE RESOLUTION",
+      "indicator": "The building control framework includes a dispute resolution mechanism",
+      "value": "Partial",
+      "source": "Global Assessment of Building Code"
+    },
+    {
+      "theme": "Transparency and access to information",
+      "topic": "GIS",
+      "indicator": "Are the GIS and/or national spatial platforms integrated between the permit-issuing agency and other stakeholder agencies (i.e., cadaster, land registries, municipal departments, utility service providers, etc.)?",
+      "value": "1",
+      "source": "B-ready Methodology (2.2.2.2.)"
+    },
+    {
+      "theme": "Transparency and access to information",
+      "topic": "GIS",
+      "indicator": "Is there a Geographic Information System used by the land administration agency in the measured city?",
+      "value": "Yes",
+      "source": "B-ready Methodology (2.2.1.3.)"
+    },
+    {
+      "theme": "Transparency and access to information",
+      "topic": "ONLINE REQUIREMENTS",
+      "indicator": "Are the requirements to obtain any type of building related permits published online?",
+      "value": "Yes",
+      "source": "B-ready Methodology (2.3.2.3.)"
+    },
+    {
+      "theme": "Transparency and access to information",
+      "topic": "ONLINE REQUIREMENTS",
+      "indicator": "List of required documents necessary to obtain a building permit (i.e., land ownership certificate, types of drawings and plans, etc.)",
+      "value": "Yes",
+      "source": "B-ready Methodology (2.3.2.2. - 2)"
+    },
+    {
+      "theme": "Transparency and access to information",
+      "topic": "ONLINE REQUIREMENTS",
+      "indicator": "List of required documents necessary to obtain an occupancy permit",
+      "value": "Yes",
+      "source": "B-ready Methodology (2.3.2.2. - 3)"
+    },
+    {
+      "theme": "Transparency and access to information",
+      "topic": "ONLINE REQUIREMENTS",
+      "indicator": "List of required pre-approvals of the drawings/plans by the relevant agencies (i.e., electrical, water, sewerage, environmental etc.)",
+      "value": "Yes",
+      "source": "B-ready Methodology (2.3.2.2. - 1)"
+    },
+    {
+      "theme": "Transparency and access to information",
+      "topic": "STATISTICS",
+      "indicator": "Are there official, updated and publicly available online statistics tracking the number of issued building permits?",
+      "value": "No",
+      "source": "B-ready Methodology (2.3.2.5.)"
+    },
+    {
+      "theme": "Transparency and access to information",
+      "topic": "TIME AND COSTS",
+      "indicator": "How many days did it take to obtain a construction-related permit from the day of the application to the day the permit was granted?",
+      "value": "28",
+      "source": "B-ready Methodology (3.2.1.1.)"
+    },
+    {
+      "theme": "Transparency and access to information",
+      "topic": "TIME AND COSTS",
+      "indicator": "What is the total cost to complete the entire process of obtaining both a building permit for a commercial property - office building type (in local currency)?",
+      "value": "8948 USD",
+      "source": "B-ready Methodology (3.2.3.1.)"
+    },
+    {
+      "theme": "Transparency and access to information",
+      "topic": "TIME AND COSTS",
+      "indicator": "What is the total time to complete the entire process to obtain a building permit for a commercial property - office building type (calendar days)?",
+      "value": "45",
+      "source": "B-ready Methodology (3.2.2.1.)"
+    }
+  ]
+}

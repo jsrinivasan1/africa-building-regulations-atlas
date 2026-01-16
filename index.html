@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Africa Building Regulations Atlas (Mockup)</title>
+
+  <!-- Typography (similar to globalhousingdatabase.com’s clean, minimalist style) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Leaflet (CDN) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css" crossorigin="anonymous" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js" crossorigin="anonymous"></script>
+
+  <!-- Cache-bust query string so Netlify/browser caches don't keep old assets after uploads -->
+  <link rel="stylesheet" href="styles.css?v=2026-01-08-v5" />
+</head>
+<body>
+  <header class="topnav">
+    <div class="container nav-inner">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M6 19V9l6-4 6 4v10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M9 19v-6h6v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <div class="brand-title">Africa Building Regulations Atlas</div>
+          <div class="brand-sub">Building regulations and enforcement indicators</div>
+        </div>
+      </div>
+
+      <nav class="navlinks" aria-label="Primary">
+        <a class="navlink active" href="index.html">Explore</a>
+        <a class="navlink" href="#" onclick="return false;">Methodology</a>
+        <a class="navlink" href="#" onclick="return false;">About</a>
+      </nav>
+
+      <div class="nav-meta">
+        <span class="chip" id="coveragePill">Coverage: Rwanda (demo)</span>
+        <span class="chip subtle" id="buildPill" title="Build identifier">Build: 2026-01-08-v5</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <h1>Explore building regulation and enforcement across Africa</h1>
+        <p class="lead">
+          An interactive atlas compiling World Bank Group indicators on building regulatory quality and implementation.
+          Click a country to view available topics and indicator summaries.
+        </p>
+
+        <div class="hero-stats">
+          <div class="stat">
+            <div class="stat-k">Interactive map</div>
+            <div class="stat-v">Country-level navigation</div>
+          </div>
+          <div class="stat">
+            <div class="stat-k">Two selectors</div>
+            <div class="stat-v">Country + Topic</div>
+          </div>
+          <div class="stat">
+            <div class="stat-k">Demo data</div>
+            <div class="stat-v">Rwanda (cleaned workbook)</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card" role="note" aria-label="Quick start">
+        <div class="hero-card-title">Quick start</div>
+        <ol class="hero-steps">
+          <li>Select <b>Rwanda</b> on the map (or from the dropdown).</li>
+          <li>Choose a <b>Topic</b> to preview indicators and sources.</li>
+          <li>Open the country dashboard for a full indicator table.</li>
+        </ol>
+        <div class="hero-hint">Other countries show “Coming soon” in this mockup.</div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container main-grid">
+    <section class="card map-card" aria-label="Atlas map">
+      <div class="card-head">
+        <div>
+          <h2>Atlas map</h2>
+          <p class="muted">Click a country to select it. Countries with demo data are highlighted.</p>
+        </div>
+        <div class="legend">
+          <span class="dot dot-available"></span><span>Data available</span>
+          <span class="sep"></span>
+          <span class="dot dot-soon"></span><span>Coming soon</span>
+        </div>
+      </div>
+
+      <div id="map" class="map"></div>
+
+      <div class="card-foot muted">
+        Tip: If you’re on a restricted network and tiles don’t load, the country outlines should still be clickable.
+      </div>
+    </section>
+
+    <aside class="card side-card" aria-label="Selections and preview">
+      <div class="card-head">
+        <div>
+          <h2>Selections</h2>
+          <p class="muted">Use dropdowns or the map to navigate.</p>
+        </div>
+      </div>
+
+      <div class="controls">
+        <label class="field">
+          <span class="label">Country</span>
+          <select id="countrySelect"></select>
+        </label>
+
+        <label class="field">
+          <span class="label">Topic</span>
+          <select id="topicSelect"></select>
+        </label>
+
+        <button id="openCountryBtn" class="btn" type="button" disabled>
+          Open country dashboard
+        </button>
+      </div>
+
+      <div class="panel" id="summaryPanel">
+        <div class="panel-title">Preview</div>
+        <div class="panel-sub muted" id="summarySub">Select a country to view topic indicators.</div>
+        <div class="kpi-row" id="kpiRow" hidden>
+          <div class="kpi">
+            <div class="kpi-k">Indicators</div>
+            <div class="kpi-v" id="kpiIndicators">—</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-k">Sources</div>
+            <div class="kpi-v" id="kpiSources">—</div>
+          </div>
+        </div>
+        <div class="items" id="summaryItems"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">About this topic</div>
+        <div class="muted" id="aboutBox">
+          This is a placeholder narrative panel. In production, it would show a concise definition of the selected topic,
+          its regulatory intent, and how the indicator questions are interpreted for cross-economy comparability.
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">Data sources</div>
+        <ul class="sources" id="sourcesList">
+          <li class="muted">Select Rwanda to view sources extracted from the cleaned workbook.</li>
+        </ul>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="muted">Mockup UI inspired by the clean “map + metric panel” layout of Global Housing Data Visualization.</div>
+      <div class="muted">© Prototype • Africa Building Regulations Atlas</div>
+    </div>
+  </footer>
+
+  <script src="app.js?v=2026-01-08-v5"></script>
+</body>
+</html>
